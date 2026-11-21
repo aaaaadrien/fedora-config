@@ -37,6 +37,7 @@ add:vim-enhanced
 
 # CLI : Contrib Fedora
 add:git
+add:gh
 add:koji
 add:mock
 add:python3-rpmfusion
