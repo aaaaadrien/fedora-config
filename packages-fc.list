@@ -94,6 +94,7 @@ add:vorbisgain
 add:mp3gain
 add:mediainfo
 add:yt-dlp
+add:python3-streamlink
 add:mpv
 
 # CLI : Divers
